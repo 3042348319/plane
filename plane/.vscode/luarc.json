@@ -1,0 +1,16 @@
+{
+    "runtime": {
+        "version": "Lua 5.1",
+        "special": {
+            "love": "global"
+        }
+    },
+    "diagnostics": {
+        "globals": ["love"]
+    },
+    "workspace": {
+        "library": [
+            "D:/love2D/LOVE"
+        ]
+    }
+}

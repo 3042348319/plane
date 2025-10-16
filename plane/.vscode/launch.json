@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Love2D",
+            "type": "lua",
+            "request": "launch",
+            "program": "${workspaceFolder}",
+            "runtimeExecutable": "love",
+            "stopOnEntry": false
+        },
+        {
+            "name": "Launch Love2D (with Console)",
+            "type": "lua",
+            "request": "launch",
+            "program": "${workspaceFolder}",
+            "runtimeExecutable": "love",
+            "console": "externalTerminal", // 在外部终端运行，Windows 上可以看到打印信息
+            "stopOnEntry": false
+        }
+    ]
+}
